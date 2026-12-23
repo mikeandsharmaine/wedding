@@ -125,7 +125,7 @@ function renderWelcomePage() {
 
            <p class="rsvp-deadline">
     Mangyaring mag-RSVP bago o sa
-    <strong>Nobyembre 30, 2026.</strong>
+    <strong>December 27, 2026.</strong>
 </p>
 
 
