@@ -6,7 +6,7 @@ const App = {
 
     party: [],
 
-    editMode: false,
+    editMode: false,frscp
 
     apiUrl: "https://script.google.com/macros/s/AKfycbyZNzIYT8Vp1zopvc_PANgV5XBeINll9oBiK4FA83tUeutjj6EpvJJhwMxdO6TjH0di/exec"
 
@@ -125,7 +125,7 @@ function renderWelcomePage() {
 
            <p class="rsvp-deadline">
     Mangyaring mag-RSVP bago o sa
-    <strong>December 27, 2026.</strong>
+    <strong>December 26, 2026.</strong>
 </p>
 
 
